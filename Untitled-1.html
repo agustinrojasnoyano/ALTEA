@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALTEA</title>
+<head>
+    <header>
+    <img src="logo de altea.jpeg" alt="Logo Altea" width="100" height="100">
+    <h1>ALTEA</h1>
+    </header>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#8e44ad);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+section{
+    background:white;
+    color:#333;
+    margin:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+    color:#8e44ad;
+    margin-bottom:15px;
+}
+
+.botones{
+    text-align:center;
+    margin:30px;
+}
+
+.botones a{
+    text-decoration:none;
+    background:#ff6b6b;
+    color:white;
+    padding:15px 25px;
+    margin:10px;
+    display:inline-block;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.botones a:hover{
+    background:#ff4757;
+    transform:scale(1.05);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea, select{
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#8e44ad;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#6c3483;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🛡️ ALTEA</h1>
+    <p>Somos estudiantes que desarrollamos esta página web para ayudar a prevenir y frenar el bullying en las escuelas.</p>
+</header>
+
+<div class="botones">
+    <a href="#denuncia">Nueva Denuncia</a>
+    <a href="#tipos">Tipos de Bullying</a>
+    <a href="#ayuda">Pedir Ayuda</a>
+    <a href="#contacto">Contacto</a>
+</div>
+
+<section>
+    <h2>¿Quiénes Somos?</h2>
+    <p>
+        Somos un grupo de estudiantes comprometidos con la creación de un ambiente escolar seguro y respetuoso.
+        Nuestro objetivo es brindar información, apoyo y herramientas para combatir el bullying.
+    </p>
+</section>
+
+<section id="denuncia">
+    <h2>📢 Nueva Denuncia</h2>
+
+    <form>
+        <input type="text" placeholder="Nombre (opcional)">
+        <input type="text" placeholder="Curso">
+        <input type="text" placeholder="Escuela">
+
+        <select>
+            <option>Seleccione el tipo de bullying</option>
+            <option>Físico</option>
+            <option>Verbal</option>
+            <option>Social</option>
+            <option>Ciberbullying</option>
+        </select>
+
+        <textarea rows="5" placeholder="Describa la situación"></textarea>
+
+        <button type="submit">Enviar Denuncia</button>
+    </form><action="gracias.html"></form>
+</section>
+
+<section id="tipos">
+    <h2>📚 Tipos de Bullying</h2>
+
+    <ul>
+        <li><strong>Físico:</strong> golpes, empujones o agresiones.</li>
+        <li><strong>Verbal:</strong> insultos, burlas o amenazas.</li>
+        <li><strong>Social:</strong> exclusión o difusión de rumores.</li>
+        <li><strong>Ciberbullying:</strong> acoso mediante redes sociales o internet.</li>
+    </ul>
+</section>
+
+<section id="ayuda">
+    <h2>🤝 Pedir Ayuda</h2>
+
+    <form>
+        <input type="text" placeholder="Nombre">
+        <input type="email" placeholder="Correo electrónico">
+        <textarea rows="5" placeholder="¿En qué podemos ayudarte?"></textarea>
+
+        <button type="submit">Solicitar Ayuda</button>
+    </form>
+</section>
+
+<section id="contacto">
+    <h2>📞 Contacto</h2><section id="contacto">
+    <style>
+        #contacto{
+            background:white;
+            color:#333;
+            padding:30px;
+            margin:20px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        #contacto h2{
+            color:#8e44ad;
+            margin-bottom:15px;
+            text-align:center;
+        }
+
+        #contacto p{
+            margin-bottom:15px;
+            text-align:center;
+        }
+
+        #contacto input,
+        #contacto textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:2px solid #4facfe;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        #contacto input:focus,
+        #contacto textarea:focus{
+            outline:none;
+            border-color:#8e44ad;
+        }
+
+        #contacto button{
+            width:100%;
+            padding:12px;
+            background:linear-gradient(135deg,#4facfe,#8e44ad);
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        #contacto button:hover{
+            transform:scale(1.03);
+        }
+
+        .info-contacto{
+            margin-top:20px;
+            padding:15px;
+            background:#f4f4f4;
+            border-radius:10px;
+        }
+
+        .info-contacto h3{
+            color:#8e44ad;
+            margin-bottom:10px;
+        }
+    </style>
+
+    <h2>📞 Contacto</h2>
+
+    <p>
+        Si tienes dudas, sugerencias o necesitas ayuda, completa este formulario.
+        Estamos comprometidos con la prevención del bullying escolar.
+    </p>
+
+    <form>
+        <input type="text" placeholder="Nombre y Apellido" required>
+
+        <input type="email" placeholder="Correo Electrónico" required>
+
+        <input type="text" placeholder="Escuela">
+
+        <textarea rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+    </form>
